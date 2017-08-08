@@ -10,15 +10,16 @@ If you are still unsure how to setup JDA, visit the setup page of the JDA wiki
 
 ## Using A Dependency Manager
 
-The necessary snippets for adding JDA-Utilities as a dependency in a [Gradle]() or [Maven]() project
-can be found below.
+The necessary snippets for adding JDA-Utilities as a dependency in a
+[Gradle](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-gradle) or
+[Maven](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-maven) project can be found below.
 
 Replace `LATEST` with the corresponding JDA and JDA-Utilities version numbers, and you'll be good
 to go after refreshing your dependencies.
 
 ### Using Gradle
 
-If you use gradle as a dependency manager:
+If you use gradle as a dependency manager you'll need to do the following:
 
 - Add this to your `repositories` block.
     ```gradle
