@@ -1,3 +1,4 @@
+# Commands In JDA Utilities
 The internal inheritance for Commands used in JDA-Utilities is that of the `Command` object.
 
 Classes created inheriting this class gain the unique traits of commands operated using the Commands Extension.
@@ -26,7 +27,7 @@ Command's can be added to a `CommandClient` using `CommandClientBuilder#addComma
 
 > Note: the differences between the four are documented, but when possible you should try to use the first two, and avoid the second two.
 
-## The Command Client
+# The Command Client
 
 The `CommandClient` is a suite and framework for easy creation and implementation of `Command`s.
 
