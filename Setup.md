@@ -63,3 +63,10 @@ If you use maven as a dependency manager you'll need to do the following:
         <version>LATEST</version>
       </dependency>
     ```
+
+## Without A Dependency Manager
+
+If you do not use a dependency manager, you'll need to download the latest
+versions of the following:
+- [JDA-Utilities](https://github.com/JDA-Applications/JDA-Utilities/releases).
+- [JDA](https://github.com/DV8FromTheWorld/JDA/)
