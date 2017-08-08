@@ -1,5 +1,3 @@
-# Setup
-
 Because JDA-Utilities is dependent on the JDA library itself, projects making use of it must also
 setup and provide JDA in their project.
 
