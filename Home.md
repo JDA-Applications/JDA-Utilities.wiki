@@ -10,8 +10,7 @@ and conveniences that could not normally be included in the standard JDA library
 
 Currently our library focuses primarily on two projects:
 
-1) **[The Command Client]()** - A simple to use commands suite that allows easy implementation
-   and addition of commands for bots.
+1) **[Commands](https://github.com/JDA-Applications/JDA-Utilities/wiki/Commands)** - A simple to use commands suite that allows easy implementation and addition of commands for bots.
    
 2) **[The Event Waiter]()** - A versatile EventListener with very large amounts of potential,
    which we use in our menus system to create intractable reaction menus.
