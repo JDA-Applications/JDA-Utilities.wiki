@@ -23,14 +23,15 @@ For specifics, examples, and contents of either, visit the corresponding wiki pa
 
 ## Download and Setup
 
-More information on setup is available at the [setup]() page of this wiki.
+More information on setup is available at the [setup](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup)
+page of this wiki.
 
 If you use a dependency manager, visit one of the following for more info on adding
 JDA-Utilities as a dependency.
 
-> [Adding Using Gradle]()
+> [Adding Using Gradle](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-gradle)
 
-> [Adding Using Maven]()
+> [Adding Using Maven](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-maven)
 
 If you do not use a dependency manager, you can also download the latest version
 from the [releases page](https://github.com/JDA-Applications/JDA-Utilities/releases).
@@ -41,7 +42,7 @@ Documentation of all code can be found in the source on this repo, as well as th
 jar for each version on the [releases page](https://github.com/JDA-Applications/JDA-Utilities/releases).
 
 We **strongly** recommend that you read over any documentation pertaining to a part of the
-library before seeking assistance or submitting an issue or seeking assistance.
+library before seeking assistance or submitting an issue.
 
 ## Contributing
 
