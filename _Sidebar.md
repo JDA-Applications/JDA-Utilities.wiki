@@ -1,4 +1,7 @@
 - [Home](https://github.com/JDA-Applications/JDA-Utilities/wiki/Home)
+- [Commands](https://github.com/JDA-Applications/JDA-Utilities/wiki/Commands)
+    * [Commands in JDA-Utilities](https://github.com/JDA-Applications/JDA-Utilities/wiki/Commands#commands-in-jda-utilities)
+    * [The Command Client](https://github.com/JDA-Applications/JDA-Utilities/wiki/Commands#the-command-client)
 - [Setup](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup)
     * [Using Gradle](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-gradle)
     * [Using Maven](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-maven)
