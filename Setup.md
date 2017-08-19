@@ -52,7 +52,7 @@ If you use maven as a dependency manager you'll need to do the following:
       <dependency>
         <groupId>com.jagrosh</groupId>
         <artifactId>JDA-Utilities</artifactId>
-        <version>1.4</version>
+        <version>LATEST</version>
         <scope>compile</scope>
       </dependency>
     ```
