@@ -20,6 +20,11 @@ geared towards one of the two.
 
 For specifics, examples, and contents of either, visit the corresponding wiki pages.
 
+> Another service we offer is FinderUtil, a versatile and powerful set of static methods
+> that make finding discord entities in JDA such as Users, Guilds, and other things from the 
+> developer end very simple and intuitive for normal users. You can find more information about this
+> in the source code documentation [here](https://github.com/JDA-Applications/JDA-Utilities/blob/master/src/main/java/com/jagrosh/jdautilities/utils/FinderUtil.java).
+
 ## Download and Setup
 
 More information on setup is available at the [setup](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup)
@@ -31,6 +36,10 @@ JDA-Utilities as a dependency.
 > [Adding Using Gradle](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-gradle)
 
 > [Adding Using Maven](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-maven)
+
+Want a specific part of JDA-Utilities but not the entire thing? The 
+setup page offers instructions on how to exclude unnecessary parts of
+JDA-Utilities from compilation [here](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#excluding-and-cherry-picking-resources).
 
 If you do not use a dependency manager, you can also download the latest version
 from the [releases page](https://github.com/JDA-Applications/JDA-Utilities/releases).
