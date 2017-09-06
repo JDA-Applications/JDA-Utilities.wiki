@@ -5,4 +5,5 @@
 - [Setup](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup)
     * [Using Gradle](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-gradle)
     * [Using Maven](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#using-maven)
-    * [Without A Dependency Manager](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#with)
+    * [Without A Dependency Manager](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#without-a-dependency-manager)
+    * [Excluding Unnecessary Parts](https://github.com/JDA-Applications/JDA-Utilities/wiki/Setup#excluding-and-cherry-picking-resources)
