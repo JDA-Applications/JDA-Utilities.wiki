@@ -29,7 +29,7 @@ If you use gradle as a dependency manager you'll need to do the following:
 - Add these to your `dependencies` block:
     ```gradle
     dependencies {
-      compile 'com.jagrosh:JDA-Utilities:LATEST'
+      compile 'com.jagrosh:jda-utilities:LATEST'
       compile 'net.dv8tion:JDA:LATEST'
     }
     ```
@@ -51,7 +51,7 @@ If you use maven as a dependency manager you'll need to do the following:
     ```xml
       <dependency>
         <groupId>com.jagrosh</groupId>
-        <artifactId>JDA-Utilities</artifactId>
+        <artifactId>jda-utilities</artifactId>
         <version>LATEST</version>
         <scope>compile</scope>
       </dependency>
