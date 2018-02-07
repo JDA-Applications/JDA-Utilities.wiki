@@ -1,3 +1,8 @@
+# Notice
+
+Currently the wiki is outdated, as much of the library has changed in between 1.9 and 2.1
+Most of what you will find is outdated.
+
 # JDA-Utilities
 
 JDA-Utilities is a utilities extension library for the popular Java Discord API library
