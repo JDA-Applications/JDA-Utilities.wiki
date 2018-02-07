@@ -5,15 +5,18 @@ Classes created inheriting this class gain the unique traits of commands operate
 <br>Using several fields, a command can define properties that make it unique and complex while maintaining a low level of development.
 All Commands extending this class can define any number of these fields in a object constructor and then create the command action/response in the abstract `execute(CommandEvent event)` body:
 ```java
-public class ExampleCmd extends Command {
-    public ExampleCmd() {
+public class ExampleCmd extends Command
+{
+    public ExampleCmd()
+    {
         this.name = "example";
         this.aliases = new String[]{"test","demo"};
         this.help = "gives an example of commands do";
     }
 
     @Override
-    protected void execute(CommandEvent event) {
+    protected void execute(CommandEvent event)
+    {
         event.reply("Hey look! This would be the bot's reply if this was a command!");
     }
 }
